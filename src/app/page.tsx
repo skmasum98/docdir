@@ -24,6 +24,25 @@ import {
 // revalidatePath in admin/image actions). Big TTFB win vs per-request DB reads.
 export const revalidate = 3600;
 
+export const metadata = {
+  title: "DrChamber - Find Doctors, Hospitals & Test Prices in Bangladesh",
+  description: "Find verified specialist doctors, hospitals, and diagnostic centers across Bangladesh. Compare diagnostic test prices, check patient prep guidelines, and book appointments with confidence.",
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    title: "DrChamber - Find Verified Doctors & Hospitals in Bangladesh",
+    description: "Search verified specialist doctors, compare hospital diagnostic test prices, check patient prep guidelines, and book appointments with confidence.",
+    type: "website",
+    locale: "en_BD",
+    siteName: "DrChamber",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
+
 export default async function HomePage() {
   const [
     divisions,
@@ -80,6 +99,23 @@ export default async function HomePage() {
   ]);
 
   return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            name: "DrChamber",
+            url: "https://www.drchamber.info/",
+            potentialAction: {
+              "@type": "SearchAction",
+              target: "https://www.drchamber.info/search?q={search_term_string}",
+              "query-input": "required name=search_term_string",
+            },
+          }),
+        }}
+      />
     <main className="mx-auto w-full max-w-6xl px-3 py-5 sm:px-5 sm:py-8 lg:px-6 lg:py-10">
       <div className="space-y-8 sm:space-y-10 lg:space-y-12">
         {/* ================= HERO — doctors & hospitals first ================= */}
@@ -566,6 +602,7 @@ export default async function HomePage() {
         </section>
       </div>
     </main>
+    </>
   );
 }
 

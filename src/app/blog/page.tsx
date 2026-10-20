@@ -8,6 +8,20 @@ export const metadata: Metadata = {
   title: "Health Articles & Medical Blogs",
   description:
     "Read health articles, medical guidance and wellness tips from verified doctors in Bangladesh.",
+  openGraph: {
+    title: "Health Articles & Medical Blogs",
+    description: "Read health articles, medical guidance and wellness tips from verified doctors in Bangladesh.",
+    type: "website",
+    locale: "en_BD",
+    siteName: "DrChamber",
+    images: [{ url: "/opengraph-image.svg", width: 1200, height: 630, alt: "DrChamber Blog" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Health Articles & Medical Blogs",
+    description: "Read health articles, medical guidance and wellness tips from verified doctors in Bangladesh.",
+    images: ["/twitter-image.svg"],
+  },
   alternates: {
     canonical: `${SITE_URL}/blog`,
   },

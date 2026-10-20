@@ -45,8 +45,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       siteName: "DrChamber",
       type: "article",
       locale: "en_BD",
+      images: post.doctor?.profilePhoto
+        ? [{ url: post.doctor.profilePhoto, alt: post.title }]
+        : [{ url: "/opengraph-image.svg", width: 1200, height: 630, alt: "DrChamber" }],
     },
-    twitter: { card: "summary", title: post.title, description },
+    twitter: {
+      card: "summary_large_image",
+      title: post.title,
+      description,
+      images: post.doctor?.profilePhoto ? [post.doctor.profilePhoto] : ["/twitter-image.svg"],
+    },
   };
 }
 
@@ -87,6 +95,7 @@ export default async function BlogDetailPage({ params }: Props) {
     url: pageUrl,
     datePublished: publishDate.toISOString(),
     dateModified: post.updatedAt.toISOString(),
+    image: post.doctor?.profilePhoto ? [post.doctor.profilePhoto] : ["https://www.drchamber.info/opengraph-image.svg"],
     author: post.doctor
       ? {
           "@type": "Physician",

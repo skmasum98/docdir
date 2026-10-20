@@ -1,4 +1,4 @@
-import { notFound, redirect } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import { prisma } from "@/lib/prisma";
 
 type Props = {
@@ -17,5 +17,5 @@ export default async function DivisionPage({ params }: Props) {
     notFound();
   }
 
-  redirect(`/search?division=${divisionRecord.slug}`);
+  permanentRedirect(`/search?division=${divisionRecord.slug}`);
 }

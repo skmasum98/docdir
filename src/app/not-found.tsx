@@ -47,7 +47,7 @@ export default function NotFound() {
               Hospitals
             </Link>
             <a
-              href="tel:+8801700000000"
+              href="tel:+8801924810590"
               className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50"
             >
               <Phone className="h-3.5 w-3.5" />

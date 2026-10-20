@@ -67,7 +67,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     );
 
   return {
-    title,
+    title: {
+      absolute: title,
+    },
     description,
     keywords: [
       `${specialty.name} doctor Bangladesh`,

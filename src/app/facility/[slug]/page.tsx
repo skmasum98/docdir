@@ -111,7 +111,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     : `Diagnostic test pricing list, doctor schedule, emergency numbers, and contact details for ${facility.name} in ${location}. ${facility.tests.length > 0 ? `Tests available: ${testNames}.` : ""} Hotline: ${facility.hotline || facility.phone || "N/A"}.`;
   
   return {
-    title: `${facility.name} - ${typeName} in ${location}`,
+    title: {
+      absolute: `${facility.name} - ${typeName} in ${location}`,
+    },
     description: description.slice(0, 160),
     keywords: [
       facility.name,

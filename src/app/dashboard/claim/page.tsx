@@ -18,7 +18,10 @@ import {
   Lock,
 } from "lucide-react";
 
-export const metadata = { title: "Claim Doctor Profile" };
+export const metadata = {
+  title: "Claim Doctor Profile",
+  robots: { index: false, follow: false },
+};
 
 type Props = { searchParams: Promise<{ doctorId?: string }> };
 
@@ -175,7 +178,7 @@ export default async function ClaimPage({ searchParams }: Props) {
               Are you a practicing doctor needing urgent verification within 1 hour? Contact our verification team on WhatsApp.
             </p>
             <a
-              href="https://wa.me/8801700000000?text=Hello%20Doctor%20Directory,%20I%20have%20submitted%20a%20profile%20claim%20and%20need%20urgent%20verification"
+              href="https://wa.me/8801924810590?text=Hello%20Doctor%20Directory,%20I%20have%20submitted%20a%20profile%20claim%20and%20need%20urgent%20verification"
               target="_blank"
               rel="noreferrer"
               className="flex items-center justify-center gap-2 w-full rounded-2xl bg-emerald-600 px-4 py-2.5 text-xs font-bold text-white shadow-xs hover:bg-emerald-700 transition"

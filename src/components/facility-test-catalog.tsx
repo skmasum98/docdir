@@ -88,7 +88,7 @@ export function FacilityTestCatalog({
     const text = encodeURIComponent(
       `Hello ${facilityName},\nI would like to inquire about/book the diagnostic test:\n- *${test.name}* (${test.code})\n- Price: ৳${effectivePrice}\nCould you please let me know current availability and reporting times?`
     );
-    const phone = facilityPhone ? facilityPhone.replace(/[^0-9]/g, "") : "8801700000000";
+    const phone = facilityPhone ? facilityPhone.replace(/[^0-9]/g, "") : "8801924810590";
     const cleanPhone = phone.startsWith("88") ? phone : `88${phone}`;
     return `https://wa.me/${cleanPhone}?text=${text}`;
   }
@@ -338,7 +338,7 @@ export function FacilityTestCatalog({
           href={
             facilityPhone
               ? `tel:${facilityPhone}`
-              : "https://wa.me/8801700000000?text=Hello,%20I%20would%20like%20to%20request%20Home%20Sample%20Collection"
+              : "https://wa.me/8801924810590?text=Hello,%20I%20would%20like%20to%20request%20Home%20Sample%20Collection"
           }
           className="shrink-0 rounded-xl bg-indigo-600 px-4 py-2 text-xs font-semibold text-white hover:bg-indigo-700 transition shadow-xs"
         >

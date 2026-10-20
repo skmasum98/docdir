@@ -52,11 +52,15 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_BD",
     siteName: "DrChamber",
+    images: [
+      { url: "/opengraph-image.svg", width: 1200, height: 630, alt: "DrChamber" },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "DrChamber - Find Verified Doctors & Hospitals in Bangladesh",
     description: "Search verified specialist doctors, compare hospital diagnostic test prices, check patient prep guidelines, and book appointments with confidence.",
+    images: ["/twitter-image.svg"],
   },
   robots: {
     index: true,
@@ -81,6 +85,9 @@ export const metadata: Metadata = {
     icon: [
       { url: "/favicon.ico", sizes: "32x32", type: "image/x-icon" },
     ],
+    apple: [
+      { url: "/logo.webp", sizes: "180x180" },
+    ],
   },
 };
 
@@ -93,7 +100,7 @@ export default async function RootLayout({
   // free of dynamic data lets public pages prerender + ISR-cache for fast TTFB.
   // Navigation reads the session client-side via useSession().
   // Google Analytics 4 — override via NEXT_PUBLIC_GA_ID env if needed
-  const gaId = "G-GE2QF417LX";
+  const gaId = process.env.NEXT_PUBLIC_GA_ID || "G-GE2QF417LX";
 
   return (
     <html

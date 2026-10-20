@@ -88,7 +88,9 @@ export async function generateMetadata({
     `${siteUrl}/doctor/${doctor.slug}`;
 
   return {
-    title,
+    title: {
+      absolute: title,
+    },
     description,
 
     keywords: [

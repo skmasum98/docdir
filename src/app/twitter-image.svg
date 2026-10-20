@@ -1,0 +1,6 @@
+<svg width="1200" height="600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="600" fill="#0f172a"/>
+  <rect x="60" y="60" width="1080" height="480" rx="24" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+  <text x="600" y="270" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="72" font-weight="800" fill="#f8fafc">DrChamber</text>
+  <text x="600" y="350" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="600" fill="#10b981">Find Verified Doctors &amp; Hospitals in Bangladesh</text>
+</svg>

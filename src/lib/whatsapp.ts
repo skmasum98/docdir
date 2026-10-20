@@ -36,7 +36,7 @@ function getWhatsAppConfig(): WhatsAppConfig {
 }
 
 export interface OtpWhatsAppData {
-  to: string; // E.164 format, e.g. "8801700000000"
+  to: string; // E.164 format, e.g. "8801924810590"
   userName: string;
   otp: string;
   expiresMinutes: number;

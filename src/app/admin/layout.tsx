@@ -1,6 +1,10 @@
 import Link from "next/link";
 import { requireAdmin } from "@/lib/auth-helpers";
 
+export const metadata = {
+  robots: { index: false, follow: false },
+};
+
 const navItems = [
   { href: "/admin", label: "Overview" },
   { href: "/admin/doctors", label: "Doctors" },

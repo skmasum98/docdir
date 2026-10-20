@@ -255,7 +255,7 @@ export default function ProfileSection({ user }: ProfileSectionProps) {
                 type="tel"
                 value={phone}
                 onChange={(e) => setPhone(e.target.value)}
-                placeholder="e.g. +8801700000000"
+                placeholder="e.g. +8801924810590"
                 className="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:border-slate-500 focus:outline-none bg-white"
               />
             </div>
