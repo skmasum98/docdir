@@ -23,7 +23,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const post = await prisma.blog.findUnique({
     where: { slug },
-    select: { title: true, excerpt: true, content: true, status: true },
+    select: {
+      title: true,
+      excerpt: true,
+      content: true,
+      status: true,
+      doctor: { select: { profilePhoto: true } },
+    },
   });
   // Only published posts are indexable; drafts fall through to notFound below.
   if (!post || post.status !== "PUBLISHED") {
